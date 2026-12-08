@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280" role="img">
+<defs><radialGradient id="g1"><stop offset="0" stop-color="#ff8a65" stop-opacity=".35"/><stop offset="1" stop-color="#ff8a65" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".30"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop offset="0" stop-color="#4ade80" stop-opacity=".12"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient></defs>
+<style>
+.in{opacity:0;animation:in .8s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.caret{animation:caret 1s steps(2) infinite}
+@keyframes caret{50%{opacity:0}}
+.drift1{animation:d1 14s ease-in-out infinite}
+.drift2{animation:d2 18s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,20px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-70px,-16px)}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<clipPath id="clip"><rect width="580" height="280" rx="18"/></clipPath><g clip-path="url(#clip)"><rect width="580" height="280" fill="#0a1214"/><ellipse class="drift1" cx="70" cy="28" rx="203" ry="224" fill="url(#g1)"/><ellipse class="drift2" cx="452" cy="280" rx="174" ry="168" fill="url(#g2)"/><ellipse cx="319" cy="14" rx="145" ry="112" fill="url(#g3)"/></g><rect x=".75" y=".75" width="578.5" height="278.5" rx="18" fill="none" stroke="#1d3d44" stroke-width="1.5"/><rect x="18" y="18" width="544" height="244" rx="14" fill="#0c181b" fill-opacity=".78" stroke="#25515a"/><text x="566" y="271" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#4b5a73" text-anchor="end">thar-26</text>
+<rect x="44" y="44" width="92" height="22" rx="11" fill="#ff8a65" fill-opacity=".12" stroke="#ff8a65" stroke-opacity=".5"/><circle class="pulse" cx="56" cy="55" r="3.2" fill="#ff8a65"/><text x="65" y="59" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="11" fill="#ff8a65" font-weight="800" letter-spacing="1">SECURITY</text>
+<text x="536" y="60" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#2dd4bf" text-anchor="end" font-weight="700">&gt; open repo</text>
+<text x="44" y="104" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="25" fill="#f0f6ff" font-weight="800">LLM Intrusion Detection</text>
+<text x="44" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="14" fill="#8b9bb4" >Random Forest on 25,000 real connections, 0.43%</text><text x="44" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="14" fill="#8b9bb4" >false positives; LLaMA 3 explains every alert.</text>
+<rect x="404" y="84" width="132" height="76" rx="12" fill="#091315" stroke="#25515a"/><text x="418" y="104" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="9" fill="#8b9bb4" font-weight="700" letter-spacing="1">F1 SCORE</text><text x="418" y="138" font-family="'Segoe UI', Inter, 'Helvetica Neue', Verdana, Arial, sans-serif" font-size="26" fill="#ff8a65" font-weight="800">99.73%</text><rect x="418" y="146" width="104" height="4" rx="2" fill="#16292d"/><rect class="grow" style="animation-delay:.4s" x="418" y="146" width="104" height="4" rx="2" fill="#ff8a65"/>
+<rect x="44" y="206" width="116" height="28" rx="8" fill="#10201f" stroke="#25515a"/><text x="55" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#f0f6ff" >Random Forest</text>
+<rect x="168" y="206" width="72" height="28" rx="8" fill="#10201f" stroke="#25515a"/><text x="179" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#f0f6ff" >LLaMA 3</text>
+<rect x="248" y="206" width="65" height="28" rx="8" fill="#10201f" stroke="#25515a"/><text x="259" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#f0f6ff" >Python</text>
+</svg>
